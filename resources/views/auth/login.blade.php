@@ -7,6 +7,24 @@
     <div class="card w-full max-w-md p-8">
         <h1 class="font-display text-2xl font-semibold text-gray-800 mb-6 text-center">Giriş Yap</h1>
 
+        <div class="mb-6 rounded-xl border border-rose-100 bg-rose-50/70 p-4">
+            <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-rose-600">Demo hesap</p>
+                    <p class="mt-2 text-sm text-gray-700">
+                        E-posta: <span class="select-all font-mono font-semibold text-gray-900">test@example.com</span><br>
+                        Şifre: <span class="select-all font-mono font-semibold text-gray-900">password</span>
+                    </p>
+                    <p class="mt-1 text-xs text-gray-500">Gebelik haftası, kontroller ve kayıtlarla dolu örnek hesap.</p>
+                </div>
+                <button type="button"
+                        onclick="document.getElementById('email').value='test@example.com';document.getElementById('password').value='password';"
+                        class="shrink-0 rounded-lg bg-white px-3 py-2 text-xs font-semibold text-rose-700 ring-1 ring-rose-200 transition hover:bg-rose-100">
+                    Bilgileri doldur
+                </button>
+            </div>
+        </div>
+
         <form method="POST" action="{{ route('login') }}" class="space-y-5">
             @csrf
 
